@@ -1,0 +1,46 @@
+hyperparameter,value,variant_index,is_optimal,fold,target,rmse,nrmse
+batch_size,8,0,False,1,Specific Growth Rate [d^-1],0.026651927976072323,0.3977899697921242
+batch_size,8,0,False,1,Specific Death Rate [d^-1],0.0033278704920614477,0.27732254100512066
+batch_size,8,0,False,1,Specific Production Rate [pg cell^-1 d^-1],2.53069127174981,0.47672436126020723
+batch_size,8,0,False,2,Specific Growth Rate [d^-1],0.02670816348015573,0.4046691436387232
+batch_size,8,0,False,2,Specific Death Rate [d^-1],0.0032982975006381455,0.29984522733074054
+batch_size,8,0,False,2,Specific Production Rate [pg cell^-1 d^-1],2.5166426917328746,0.46996128697159195
+batch_size,8,0,False,3,Specific Growth Rate [d^-1],0.026433190875237808,0.39452523694384783
+batch_size,8,0,False,3,Specific Death Rate [d^-1],0.0033180534779403267,0.30164122526730247
+batch_size,8,0,False,3,Specific Production Rate [pg cell^-1 d^-1],2.5268471800476764,0.48379229945389174
+batch_size,16,1,False,1,Specific Growth Rate [d^-1],0.026185865540208523,0.390833814032963
+batch_size,16,1,False,1,Specific Death Rate [d^-1],0.003302157595113766,0.2751797995928138
+batch_size,16,1,False,1,Specific Production Rate [pg cell^-1 d^-1],2.5102004296864857,0.4728643552202102
+batch_size,16,1,False,2,Specific Growth Rate [d^-1],0.026320767348243655,0.398799505276419
+batch_size,16,1,False,2,Specific Death Rate [d^-1],0.0032571495176029956,0.29610450160027235
+batch_size,16,1,False,2,Specific Production Rate [pg cell^-1 d^-1],2.473831124731627,0.46196659658853917
+batch_size,16,1,False,3,Specific Growth Rate [d^-1],0.026072762098358078,0.38914570296056833
+batch_size,16,1,False,3,Specific Death Rate [d^-1],0.0032636924729476467,0.29669931572251335
+batch_size,16,1,False,3,Specific Production Rate [pg cell^-1 d^-1],2.476759544171775,0.4742024783020822
+batch_size,32,2,True,1,Specific Growth Rate [d^-1],0.025879092428746944,0.38625511087682
+batch_size,32,2,True,1,Specific Death Rate [d^-1],0.0032757624707470605,0.27298020589558836
+batch_size,32,2,True,1,Specific Production Rate [pg cell^-1 d^-1],2.4687862543964543,0.4650628716956682
+batch_size,32,2,True,2,Specific Growth Rate [d^-1],0.02597095252852463,0.3934992807352216
+batch_size,32,2,True,2,Specific Death Rate [d^-1],0.003215425286756646,0.29231138970514964
+batch_size,32,2,True,2,Specific Production Rate [pg cell^-1 d^-1],2.4503804477633517,0.4575873852032403
+batch_size,32,2,True,3,Specific Growth Rate [d^-1],0.025663966893545095,0.38304428199321033
+batch_size,32,2,True,3,Specific Death Rate [d^-1],0.0032313032140824337,0.2937548376438576
+batch_size,32,2,True,3,Specific Production Rate [pg cell^-1 d^-1],2.4348859218988306,0.46618531914586075
+batch_size,64,3,False,1,Specific Growth Rate [d^-1],0.0258690941583547,0.3861058829605179
+batch_size,64,3,False,1,Specific Death Rate [d^-1],0.003247825781108109,0.27065214842567575
+batch_size,64,3,False,1,Specific Production Rate [pg cell^-1 d^-1],2.4617244288862272,0.4637325852663139
+batch_size,64,3,False,2,Specific Growth Rate [d^-1],0.025937265997545245,0.3929888787506855
+batch_size,64,3,False,2,Specific Death Rate [d^-1],0.003195008627462337,0.2904553297693034
+batch_size,64,3,False,2,Specific Production Rate [pg cell^-1 d^-1],2.439224649673255,0.4555041362601784
+batch_size,64,3,False,3,Specific Growth Rate [d^-1],0.02570009028946255,0.38358343715615745
+batch_size,64,3,False,3,Specific Death Rate [d^-1],0.0032118076592809615,0.29198251448008744
+batch_size,64,3,False,3,Specific Production Rate [pg cell^-1 d^-1],2.4235482958705963,0.4640146076719503
+batch_size,128,4,False,1,Specific Growth Rate [d^-1],0.025874840011072625,0.38619164195630784
+batch_size,128,4,False,1,Specific Death Rate [d^-1],0.0032265186947323427,0.2688765578943619
+batch_size,128,4,False,1,Specific Production Rate [pg cell^-1 d^-1],2.453017668430835,0.46209243071128103
+batch_size,128,4,False,2,Specific Growth Rate [d^-1],0.025913137221485718,0.3926232912346321
+batch_size,128,4,False,2,Specific Death Rate [d^-1],0.003194356583120854,0.29039605301098675
+batch_size,128,4,False,2,Specific Production Rate [pg cell^-1 d^-1],2.441191106730214,0.45587135513169263
+batch_size,128,4,False,3,Specific Growth Rate [d^-1],0.025774515739141236,0.384694264763302
+batch_size,128,4,False,3,Specific Death Rate [d^-1],0.003196998127547435,0.2906361934134032
+batch_size,128,4,False,3,Specific Production Rate [pg cell^-1 d^-1],2.426688500134421,0.4646158338377218

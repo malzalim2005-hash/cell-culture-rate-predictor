@@ -1,0 +1,13 @@
+fold,model,target,rmse,nrmse
+1,polynomial_regression,Specific Growth Rate [d^-1],0.03148868684767118,0.4699804007115101
+1,polynomial_regression,Specific Death Rate [d^-1],0.003374898346513876,0.28124152887615633
+1,polynomial_regression,Specific Production Rate [pg cell^-1 d^-1],2.862043337086601,0.5410289862167487
+2,polynomial_regression,Specific Growth Rate [d^-1],0.03099870950343539,0.469677416718718
+2,polynomial_regression,Specific Death Rate [d^-1],0.003295034877483862,0.3295034877483863
+2,polynomial_regression,Specific Production Rate [pg cell^-1 d^-1],2.9504155809784844,0.5520728972219646
+3,polynomial_regression,Specific Growth Rate [d^-1],0.030927855836386693,0.45989376708381696
+3,polynomial_regression,Specific Death Rate [d^-1],0.003301858062775632,0.30016891479778474
+3,polynomial_regression,Specific Production Rate [pg cell^-1 d^-1],2.8913789906845544,0.5302606924367621
+4,polynomial_regression,Specific Growth Rate [d^-1],0.030996779026715493,0.47687352348793066
+4,polynomial_regression,Specific Death Rate [d^-1],0.0033287474635564575,0.3026134057778598
+4,polynomial_regression,Specific Production Rate [pg cell^-1 d^-1],2.8723599747476896,0.5582004517801465

@@ -1,0 +1,13 @@
+fold,model,target,rmse,nrmse
+1,neural_network,Specific Growth Rate [d^-1],0.025995597175869287,0.3879939876995416
+1,neural_network,Specific Death Rate [d^-1],0.003246371488610527,0.27053095738421057
+1,neural_network,Specific Production Rate [pg cell^-1 d^-1],2.462864397774421,0.46556982944696046
+2,neural_network,Specific Growth Rate [d^-1],0.026118758912903963,0.3957387714076358
+2,neural_network,Specific Death Rate [d^-1],0.0032269119192441607,0.32269119192441614
+2,neural_network,Specific Production Rate [pg cell^-1 d^-1],2.443181490140086,0.45716077843291125
+3,neural_network,Specific Growth Rate [d^-1],0.02592965643847089,0.38557109945681617
+3,neural_network,Specific Death Rate [d^-1],0.003237814267297928,0.2943467515725389
+3,neural_network,Specific Production Rate [pg cell^-1 d^-1],2.448106022157428,0.4489672224395815
+4,neural_network,Specific Growth Rate [d^-1],0.02581489245918314,0.3971521916797406
+4,neural_network,Specific Death Rate [d^-1],0.0032130953031579753,0.2920995730143614
+4,neural_network,Specific Production Rate [pg cell^-1 d^-1],2.4399112941537964,0.4741604808150019

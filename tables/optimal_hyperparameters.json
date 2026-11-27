@@ -1,0 +1,17 @@
+{
+  "optimal_hyperparameters": {
+    "weight_decay": 0.0,
+    "learning_rate": 0.001,
+    "hidden_layers": [
+      64,
+      64,
+      32
+    ],
+    "batch_size": 32,
+    "activation": "sigmoid"
+  },
+  "selection_mean_nrmse": 0.3855679221359045,
+  "search_trials": 24,
+  "search_epochs": 120,
+  "full_grid_size": 720
+}

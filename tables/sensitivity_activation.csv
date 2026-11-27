@@ -1,0 +1,37 @@
+hyperparameter,value,variant_index,is_optimal,fold,target,rmse,nrmse
+activation,sigmoid,0,True,1,Specific Growth Rate [d^-1],0.025879092428746944,0.38625511087682
+activation,sigmoid,0,True,1,Specific Death Rate [d^-1],0.0032757624707470605,0.27298020589558836
+activation,sigmoid,0,True,1,Specific Production Rate [pg cell^-1 d^-1],2.4687862543964543,0.4650628716956682
+activation,sigmoid,0,True,2,Specific Growth Rate [d^-1],0.02597095252852463,0.3934992807352216
+activation,sigmoid,0,True,2,Specific Death Rate [d^-1],0.003215425286756646,0.29231138970514964
+activation,sigmoid,0,True,2,Specific Production Rate [pg cell^-1 d^-1],2.4503804477633517,0.4575873852032403
+activation,sigmoid,0,True,3,Specific Growth Rate [d^-1],0.025663966893545095,0.38304428199321033
+activation,sigmoid,0,True,3,Specific Death Rate [d^-1],0.0032313032140824337,0.2937548376438576
+activation,sigmoid,0,True,3,Specific Production Rate [pg cell^-1 d^-1],2.4348859218988306,0.46618531914586075
+activation,tanh,1,False,1,Specific Growth Rate [d^-1],0.02860745295439325,0.42697690976706343
+activation,tanh,1,False,1,Specific Death Rate [d^-1],0.003532516453744783,0.29437637114539855
+activation,tanh,1,False,1,Specific Production Rate [pg cell^-1 d^-1],2.7274790019010937,0.5137946692853148
+activation,tanh,1,False,2,Specific Growth Rate [d^-1],0.02879517106113318,0.43629047062322995
+activation,tanh,1,False,2,Specific Death Rate [d^-1],0.0034228942261117397,0.31117220237379456
+activation,tanh,1,False,2,Specific Production Rate [pg cell^-1 d^-1],2.6898180472827535,0.5023002889416908
+activation,tanh,1,False,3,Specific Growth Rate [d^-1],0.028219596998870757,0.4211880149085187
+activation,tanh,1,False,3,Specific Death Rate [d^-1],0.0034225665041626237,0.3111424094693294
+activation,tanh,1,False,3,Specific Production Rate [pg cell^-1 d^-1],2.7158901809785796,0.519986632391074
+activation,relu,2,False,1,Specific Growth Rate [d^-1],0.027321659739352747,0.4077859662589962
+activation,relu,2,False,1,Specific Death Rate [d^-1],0.0033959265147449585,0.28299387622874655
+activation,relu,2,False,1,Specific Production Rate [pg cell^-1 d^-1],2.7002072254895695,0.5086572902871941
+activation,relu,2,False,2,Specific Growth Rate [d^-1],0.027170688149391827,0.4116770931726034
+activation,relu,2,False,2,Specific Death Rate [d^-1],0.0033076560896027826,0.3006960081457075
+activation,relu,2,False,2,Specific Production Rate [pg cell^-1 d^-1],2.6692748731112785,0.4984640285922089
+activation,relu,2,False,3,Specific Growth Rate [d^-1],0.026507738532558903,0.39563788854565524
+activation,relu,2,False,3,Specific Death Rate [d^-1],0.003362549005293045,0.30568627320845865
+activation,relu,2,False,3,Specific Production Rate [pg cell^-1 d^-1],2.704902648841093,0.5178829501897555
+activation,leakyrelu,3,False,1,Specific Growth Rate [d^-1],0.02688919739549562,0.40133130441038234
+activation,leakyrelu,3,False,1,Specific Death Rate [d^-1],0.0034061614179529114,0.2838467848294093
+activation,leakyrelu,3,False,1,Specific Production Rate [pg cell^-1 d^-1],2.7060362468496613,0.5097553446076408
+activation,leakyrelu,3,False,2,Specific Growth Rate [d^-1],0.02739833587954067,0.41512630120516164
+activation,leakyrelu,3,False,2,Specific Death Rate [d^-1],0.003345923208263751,0.30417483711488646
+activation,leakyrelu,3,False,2,Specific Production Rate [pg cell^-1 d^-1],2.7101611182990144,0.5060991817551848
+activation,leakyrelu,3,False,3,Specific Growth Rate [d^-1],0.027212405733834797,0.4061553094602208
+activation,leakyrelu,3,False,3,Specific Death Rate [d^-1],0.003326651402719912,0.3024228547927193
+activation,leakyrelu,3,False,3,Specific Production Rate [pg cell^-1 d^-1],2.6761693949665926,0.5123816570872282

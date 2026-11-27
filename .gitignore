@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.DS_Store
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+figures/smoke/
+tables/smoke/
+full_run.log

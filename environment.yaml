@@ -1,0 +1,12 @@
+# Minimal cross-platform environment spec. For course submission run:
+# conda export > environment.yaml (in your actual CHG 4360C environment), then delete prefix.
+name: cell-culture-ml
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.11,<3.15
+  - matplotlib
+  - numpy
+  - pandas
+  - pytorch
+  - scikit-learn

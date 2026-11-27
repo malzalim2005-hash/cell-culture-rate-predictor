@@ -1,0 +1,46 @@
+hyperparameter,value,variant_index,is_optimal,fold,target,rmse,nrmse
+learning_rate,0.00025,0,False,1,Specific Growth Rate [d^-1],0.026237226781532407,0.3916003997243643
+learning_rate,0.00025,0,False,1,Specific Death Rate [d^-1],0.0032431237429153504,0.2702603119096125
+learning_rate,0.00025,0,False,1,Specific Production Rate [pg cell^-1 d^-1],2.4675863341432804,0.4648368341609269
+learning_rate,0.00025,0,False,2,Specific Growth Rate [d^-1],0.026265735976692108,0.39796569661654707
+learning_rate,0.00025,0,False,2,Specific Death Rate [d^-1],0.003213833586297667,0.2921666896634243
+learning_rate,0.00025,0,False,2,Specific Production Rate [pg cell^-1 d^-1],2.453567991783976,0.4581826315189498
+learning_rate,0.00025,0,False,3,Specific Growth Rate [d^-1],0.026104995939217463,0.38962680506294717
+learning_rate,0.00025,0,False,3,Specific Death Rate [d^-1],0.003221388303847126,0.29285348216792056
+learning_rate,0.00025,0,False,3,Specific Production Rate [pg cell^-1 d^-1],2.4236909185350948,0.4640419143279906
+learning_rate,0.0005,1,False,1,Specific Growth Rate [d^-1],0.025880253990562527,0.3862724476203362
+learning_rate,0.0005,1,False,1,Specific Death Rate [d^-1],0.0032454257746065813,0.2704521478838818
+learning_rate,0.0005,1,False,1,Specific Production Rate [pg cell^-1 d^-1],2.4531709344863932,0.4621213025311092
+learning_rate,0.0005,1,False,2,Specific Growth Rate [d^-1],0.025923174475297135,0.39277537083783537
+learning_rate,0.0005,1,False,2,Specific Death Rate [d^-1],0.0031957537010142145,0.29052306372856496
+learning_rate,0.0005,1,False,2,Specific Production Rate [pg cell^-1 d^-1],2.440781130804908,0.45579479566851694
+learning_rate,0.0005,1,False,3,Specific Growth Rate [d^-1],0.02590420083627783,0.3866298632280273
+learning_rate,0.0005,1,False,3,Specific Death Rate [d^-1],0.003206599961716604,0.2915090874287822
+learning_rate,0.0005,1,False,3,Specific Production Rate [pg cell^-1 d^-1],2.42231318796199,0.4637781328665499
+learning_rate,0.001,2,True,1,Specific Growth Rate [d^-1],0.025879092428746944,0.38625511087682
+learning_rate,0.001,2,True,1,Specific Death Rate [d^-1],0.0032757624707470605,0.27298020589558836
+learning_rate,0.001,2,True,1,Specific Production Rate [pg cell^-1 d^-1],2.4687862543964543,0.4650628716956682
+learning_rate,0.001,2,True,2,Specific Growth Rate [d^-1],0.02597095252852463,0.3934992807352216
+learning_rate,0.001,2,True,2,Specific Death Rate [d^-1],0.003215425286756646,0.29231138970514964
+learning_rate,0.001,2,True,2,Specific Production Rate [pg cell^-1 d^-1],2.4503804477633517,0.4575873852032403
+learning_rate,0.001,2,True,3,Specific Growth Rate [d^-1],0.025663966893545095,0.38304428199321033
+learning_rate,0.001,2,True,3,Specific Death Rate [d^-1],0.0032313032140824337,0.2937548376438576
+learning_rate,0.001,2,True,3,Specific Production Rate [pg cell^-1 d^-1],2.4348859218988306,0.46618531914586075
+learning_rate,0.002,3,False,1,Specific Growth Rate [d^-1],0.02669050246785139,0.3983657084753939
+learning_rate,0.002,3,False,1,Specific Death Rate [d^-1],0.003403845190454644,0.2836537658712203
+learning_rate,0.002,3,False,1,Specific Production Rate [pg cell^-1 d^-1],2.533320062194411,0.47721956526220427
+learning_rate,0.002,3,False,2,Specific Growth Rate [d^-1],0.02672636503644907,0.40494492479468286
+learning_rate,0.002,3,False,2,Specific Death Rate [d^-1],0.0033042832781367336,0.3003893889215212
+learning_rate,0.002,3,False,2,Specific Production Rate [pg cell^-1 d^-1],2.521204090410353,0.4708130887787774
+learning_rate,0.002,3,False,3,Specific Growth Rate [d^-1],0.026095922690655093,0.3894913834426133
+learning_rate,0.002,3,False,3,Specific Death Rate [d^-1],0.0033152308613152407,0.301384623755931
+learning_rate,0.002,3,False,3,Specific Production Rate [pg cell^-1 d^-1],2.5100499547468145,0.4805762884830202
+learning_rate,0.004,4,False,1,Specific Growth Rate [d^-1],0.027883945724125156,0.41617829438992765
+learning_rate,0.004,4,False,1,Specific Death Rate [d^-1],0.003549329897448333,0.29577749145402776
+learning_rate,0.004,4,False,1,Specific Production Rate [pg cell^-1 d^-1],2.663002085817627,0.501648692816733
+learning_rate,0.004,4,False,2,Specific Growth Rate [d^-1],0.028108828586666797,0.4258913422222242
+learning_rate,0.004,4,False,2,Specific Death Rate [d^-1],0.0034664798601027483,0.3151345327366135
+learning_rate,0.004,4,False,2,Specific Production Rate [pg cell^-1 d^-1],2.6863493554348317,0.5016525406974476
+learning_rate,0.004,4,False,3,Specific Growth Rate [d^-1],0.02763801950808272,0.4125077538519809
+learning_rate,0.004,4,False,3,Specific Death Rate [d^-1],0.003490690112405292,0.31733546476411745
+learning_rate,0.004,4,False,3,Specific Production Rate [pg cell^-1 d^-1],2.636546035886843,0.5047953352262766
