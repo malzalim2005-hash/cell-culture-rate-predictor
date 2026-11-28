@@ -12,15 +12,14 @@ This repository develops a fully connected neural network for predicting three i
 
 ## Environment
 
-- Python 3.14.10
-- Matplotlib 3.11.2
-- NumPy 2.5.4
-- Pandas 3.1.1
-- PyTorch 2.14.1
-- scikit-learn 1.9.1
+-Python 3.14.7
+-Matplotlib 3.11.0
+-NumPy 2.5.2
+-Pandas 3.0.5
+-PyTorch 2.14.0
+-scikit-learn 1.9.0
 
-To execute: put the original `dataset_cell_growth_7factor.csv` into `datasets/`, activate a compatible Python environment with the libraries listed above, and run `python main.py` from the project directory. A quick end-to-end check uses `python main.py --mode smoke`. The source dataset is available at [its public data repository](https://github.com/Shawn-Chahal/ml-appl-biochem-eng/blob/main/assignments/group_project/provided_files/dataset_cell_growth_7factor.csv). The file used for this run contained **25,600 observations**, and its SHA-256 checksum was `46cddc6fcc4256f36fa6af8323d6bf5ce0bc71818a021bfaacd3b67d23798f03`. This checksum makes the results traceable to the exact data file used.
-
+To execute: put the original `dataset_cell_growth_7factor.csv` into `datasets/`, activate a compatible Python environment with the libraries listed above, and run `python main.py` from the project directory. The source dataset is available at [its public data repository](https://github.com/Shawn-Chahal/ml-appl-biochem-eng/blob/main/assignments/group_project/provided_files/dataset_cell_growth_7factor.csv). The file used for this run contained **25,600 observations**, and its SHA-256 checksum was `46cddc6fcc4256f36fa6af8323d6bf5ce0bc71818a021bfaacd3b67d23798f03`. This checksum makes the results traceable to the exact data file used.
 
 **Reproducibility:** Run `python main.py` from the repository root with the CSV in `datasets/`. The full run rewrites exported tables, figures and the report; `python main.py --mode validate` checks output completeness without retraining. `python main.py --mode plots` rebuilds charts from saved CSV files. The `smoke` mode is for debugging only and should never be cited as final performance.
 
@@ -62,8 +61,7 @@ The baseline uses scikit-learn to compare ridge-regularized polynomial models of
 
 ### Experimental objective and metric definition
 
-The task is to estimate specific cell growth rate, specific cell death rate, and specific recombinant protein production rate as continuous outputs from seven process measurements. These responses have different physical units and potentially different magnitudes, so raw RMSE values cannot be compared directly across targets. For each output in each held-out fold, RMSE is the square root of the mean squared original-unit prediction errors. NRMSE is RMSE divided by the interquartile range of **that fold's held-out target values** (75th percentile minus 25th percentile), using the interquartile-range normalization described in the project methodology. The three per-output NRMSE values are then averaged for a single trial score. All reported results are empirical calculations from the stated source CSV, not simulated or manually adjusted performance estimates.
-
+The task is to estimate specific cell growth rate, specific cell death rate, and specific recombinant protein production rate as continuous outputs from seven process measurements. These responses have different physical units and potentially different magnitudes, so raw RMSE values cannot be compared directly across targets. For each output in each held-out fold, RMSE is the square root of the mean squared original-unit prediction errors. NRMSE is RMSE divided by the interquartile range of **that fold's held-out target values** (75th percentile minus 25th percentile), a normalization that is robust to outliers and makes errors comparable across targets with different units. The three per-output NRMSE values are then averaged for a single trial score. All reported results are empirical calculations from the stated source CSV, not simulated or manually adjusted performance estimates.
 ### Hyperparameter search and rationale
 
 The search space considered 5 network architectures, 4 activations, 4 learning rates, 3 mini-batch sizes, and 3 weight decays. This corresponds to 720 possible configurations if the full Cartesian product were evaluated. Instead, **24** randomly sampled combinations were tested using the same 80/20 development split. The selected combination was: **`hidden_layers=[64, 64, 32]`, `activation=sigmoid`, `learning_rate=0.001`, `batch_size=32`, `weight_decay=0.0`**. Its development-split mean NRMSE was **0.3856**. The full ranked trial record is saved in `tables/hyperparameter_search.csv`.
@@ -122,8 +120,7 @@ The best value in an isolated one-factor comparison need not match the hyperpara
 
 ### Hidden Layers
 
-For this controlled comparison, all other network parameters remained fixed to the original optimal configuration, and the analysis used 3-fold CV. The observed mean NRMSE across the alternatives ranged from **0.3781** to **0.4454**, a spread of **0.0673**. The lowest observed mean NRMSE was **0.3781** at `(32, 32, 16)`. This is a local comparison rather than a new joint re-optimization: changing one parameter at a time does not reveal interactions between parameters. Results include variation across folds, which should be considered before claiming that a small performance difference is meaningful.
-
+Starting from `(64, 64, 32)`, the widths were halved twice and doubled twice while the depth stayed at three layers. The two smaller networks performed as well as the selected one: mean NRMSE was **0.3803** for `(16, 16, 8)`, **0.3781** for `(32, 32, 16)` and **0.3790** for `(64, 64, 32)`, and these differences are smaller than the fold-to-fold standard deviation (about 0.004). Error rose clearly for the larger networks: **0.3918** for `(128, 128, 64)` and **0.4454** for `(256, 256, 128)`. The largest network also had the largest fold-to-fold variation (SD 0.014), and its production-rate NRMSE degraded the most (0.463 → 0.566). The relationship between the seven process variables and the three rates is therefore simple enough that a few thousand parameters are sufficient. The larger networks, trained with the same learning rate and 300 epochs, either begin to fit noise or become harder to optimize. Because `(32, 32, 16)` matches the selected network's accuracy with about a quarter of the parameters, it would be a reasonable choice if training cost or inference speed mattered.
 ![hidden_layers sensitivity](figures/sensitivity_hidden_layers.png)
 
 ### Activation
