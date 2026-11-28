@@ -12,12 +12,12 @@ This repository develops a fully connected neural network for predicting three i
 
 ## Environment
 
--Python 3.14.7
--Matplotlib 3.11.0
--NumPy 2.5.2
--Pandas 3.0.5
--PyTorch 2.14.0
--scikit-learn 1.9.0
+ -Python 3.14.7 
+ -Matplotlib 3.11.0 
+ -NumPy 2.5.2 
+ -Pandas 3.0.5 
+ -PyTorch 2.14.0 
+ -scikit-learn 1.9.0
 
 To execute: put the original `dataset_cell_growth_7factor.csv` into `datasets/`, activate a compatible Python environment with the libraries listed above, and run `python main.py` from the project directory. The source dataset is available at [its public data repository](https://github.com/Shawn-Chahal/ml-appl-biochem-eng/blob/main/assignments/group_project/provided_files/dataset_cell_growth_7factor.csv). The file used for this run contained **25,600 observations**, and its SHA-256 checksum was `46cddc6fcc4256f36fa6af8323d6bf5ce0bc71818a021bfaacd3b67d23798f03`. This checksum makes the results traceable to the exact data file used.
 
@@ -66,8 +66,19 @@ The task is to estimate specific cell growth rate, specific cell death rate, and
 
 The search space considered 5 network architectures, 4 activations, 4 learning rates, 3 mini-batch sizes, and 3 weight decays. This corresponds to 720 possible configurations if the full Cartesian product were evaluated. Instead, **24** randomly sampled combinations were tested using the same 80/20 development split. The selected combination was: **`hidden_layers=[64, 64, 32]`, `activation=sigmoid`, `learning_rate=0.001`, `batch_size=32`, `weight_decay=0.0`**. Its development-split mean NRMSE was **0.3856**. The full ranked trial record is saved in `tables/hyperparameter_search.csv`.
 
-Architecture choices ranged from one small hidden layer to three larger layers. This assesses representational capacity without immediately adding thousands of unnecessary parameters. Activation choices included saturating nonlinearities (sigmoid and tanh) as well as piecewise-linear nonlinearities (ReLU and leaky ReLU). The four learning rates span more than one order of magnitude, so the search can distinguish slow progress from overshooting. Three mini-batch sizes probe the tradeoff between noisy updates and computational throughput; three weight decays include no regularization, mild regularization, and stronger regularization. The count of actual tests per parameter level can be inspected by grouping the exported trial table, because a sampled grid is not guaranteed to select each option equally often. The number of candidate values need not be identical for each hyperparameter: architectural and activation choices are qualitatively distinct, while batch and regularization effects can be probed initially with fewer coarse levels. The selected settings minimize the common development score within the tested sample, not the unknown global optimum.
+The search space is defined in `src/config.py`:
 
+| Hyperparameter | Values searched | Levels | Trials sampled per level |
+|---|---|---:|---|
+| `hidden_layers` | `(16,)`, `(32, 16)`, `(64, 32)`, `(64, 64, 32)`, `(128, 64, 32)` | 5 | 4, 2, 11, 4, 3 |
+| `activation` | `sigmoid`, `tanh`, `relu`, `leakyrelu` | 4 | 8, 7, 6, 3 |
+| `learning_rate` | 0.0003, 0.001, 0.003, 0.01 | 4 | 5, 9, 5, 5 |
+| `batch_size` | 32, 64, 128 | 3 | 7, 12, 5 |
+| `weight_decay` | 0.0, 0.0001, 0.01 | 3 | 9, 9, 6 |
+
+The architectures range from a single 16-unit layer to three layers of up to 128 units. With seven inputs and about 19,000 training rows, this covers networks from roughly 200 to 11,500 trainable parameters, which is enough to detect both underfitting and unnecessary capacity. All four activations required by the study were included because they differ qualitatively (bounded and smooth versus piecewise linear) and cannot be ranked in advance. The learning rates are spaced roughly by factors of three, spanning 0.0003 to 0.01, so that slow convergence at the low end and unstable updates at the high end are both represented. Batch size and weight decay were given only three levels because they were expected to have a smaller effect on error than architecture and learning rate, and because each additional level multiplies the size of the grid. Weight decay includes 0 (no regularization) because 19,000 training rows is large relative to the model sizes, so overfitting was not expected to be the main problem.
+
+The full grid has 720 combinations. Training each for 120 epochs would take more than 2 hours (about 12 s per trial), so 24 combinations (3.3 % of the grid) were sampled with `ParameterSampler` using a fixed seed. Random sampling explores every hyperparameter at once instead of spending the budget on a small sub-grid, but it does not guarantee equal coverage: `(64, 32)` was sampled 11 times and `leakyrelu` only 3 times. The one-factor studies below compensate for this by testing every hyperparameter systematically around the selected configuration.
 This first stage trained each trial for **120** epochs in the default full configuration. A fixed computational budget per trial makes the search manageable and reasonably comparable. The base final-training budget of 300 epochs was chosen to allow substantial training beyond this early screen; additional 100-epoch blocks can extend it to 600 if the last 60 epoch losses have not plateaued. The chosen budget should be checked against the final four loss curves rather than assumed sufficient beforehand. Final models receive longer training because the short search may disadvantage candidates whose optimization converges slowly. The randomized search is not a complete enumeration of the grid, and conclusions about truly optimal settings should be limited accordingly.
 
 
