@@ -12,12 +12,12 @@ This repository develops a fully connected neural network for predicting three i
 
 ## Environment
 
- -Python 3.14.7 
- -Matplotlib 3.11.0 
- -NumPy 2.5.2 
- -Pandas 3.0.5 
- -PyTorch 2.14.0 
- -scikit-learn 1.9.0
+- Python 3.14.7
+- Matplotlib 3.11.0
+- NumPy 2.5.2
+- Pandas 3.0.5
+- PyTorch 2.14.0
+- scikit-learn 1.9.0
 
 To execute: put the original `dataset_cell_growth_7factor.csv` into `datasets/`, activate a compatible Python environment with the libraries listed above, and run `python main.py` from the project directory. The source dataset is available at [its public data repository](https://github.com/Shawn-Chahal/ml-appl-biochem-eng/blob/main/assignments/group_project/provided_files/dataset_cell_growth_7factor.csv). The file used for this run contained **25,600 observations**, and its SHA-256 checksum was `46cddc6fcc4256f36fa6af8323d6bf5ce0bc71818a021bfaacd3b67d23798f03`. This checksum makes the results traceable to the exact data file used.
 
